@@ -1,0 +1,7 @@
+check = { command = "echo 'checking completed'", depends_on = ["format-check", "lint-check", "typecheck"] }
+fix = { command = "echo 'fixing completed'", depends_on = ["format", "lint"] }
+format = "ruff format"
+format-check = "ruff format --check"
+lint = "ruff check --fix"
+lint-check = "ruff check"
+typecheck = "ty check src/voice_document_assistant"
